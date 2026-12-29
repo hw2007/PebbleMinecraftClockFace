@@ -2,6 +2,25 @@
 
 #define SETTINGS_KEY 1
 
+#if PBL_DISPLAY_HEIGHT == 180
+  // Platform is chalk
+  int CLOCK_X = 15;
+  int CLOCK_Y = 15;
+  int CLOCK_W = 150;
+  int CLOCK_H = 105;
+
+  int DIGITAL_TIME_Y = 128;
+#else
+  // Platform is gabbro
+  int CLOCK_X = 22;
+  int CLOCK_Y = 22;
+  int CLOCK_W = 216;
+  int CLOCK_H = 151;
+
+  int DIGITAL_TIME_Y = 195;
+#endif
+
+
 
 // Create struct to hold user settings
 typedef struct clay_settings {
@@ -168,13 +187,13 @@ static void main_window_load(Window* window) {
   layer_add_child(main_layer, bitmap_layer_get_layer(s_bg_layer));
 
   // Create clock inner
-  s_clock_layer = bitmap_layer_create(GRect(22, 22, 216, 151));
+  s_clock_layer = bitmap_layer_create(GRect(CLOCK_X, CLOCK_Y, CLOCK_W, CLOCK_H));
   bitmap_layer_set_compositing_mode(s_clock_layer, GCompOpSet);
   // Add it to the main window
   layer_add_child(main_layer, bitmap_layer_get_layer(s_clock_layer));
 
   // Create digital time display
-  s_digital_time_layer = text_layer_create(GRect(87, 195, 86, 43));
+  s_digital_time_layer = text_layer_create(GRect(0, DIGITAL_TIME_Y, bounds.size.w, 32));
   text_layer_set_background_color(s_digital_time_layer, GColorClear);
   text_layer_set_text_color(s_digital_time_layer, GColorFromHEX(0xAA5500));
   text_layer_set_font(s_digital_time_layer, 
