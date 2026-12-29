@@ -1,0 +1,371 @@
+{
+  "name": "minecraft_clock",
+  "author": "hw2007",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  },
+  "capabilities": [
+    "configurable"
+  ],
+  "pebble": {
+    "displayName": "Minecraft Clock",
+    "uuid": "2b166ec1-45cf-4afe-bb58-e6ce648c29bb",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "chalk",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "showDigitalTime"
+    ],
+    "resources": {
+      "media": [
+        {
+          "file": "MinecraftRegular-Bmg3.ttf",
+          "name": "FONT_MINECRAFT_32",
+          "type": "font"
+        },
+        {
+          "type": "bitmap",
+          "name": "MENU_ICON",
+          "file": "icon.png",
+          "menuIcon": true
+        },
+        {
+          "file": "clock/gabbro/background.png",
+          "name": "IMAGE_CLOCK_BG_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_00.png",
+          "name": "IMAGE_CLOCK_00_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_01.png",
+          "name": "IMAGE_CLOCK_01_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_02.png",
+          "name": "IMAGE_CLOCK_02_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_03.png",
+          "name": "IMAGE_CLOCK_03_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_04.png",
+          "name": "IMAGE_CLOCK_04_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_05.png",
+          "name": "IMAGE_CLOCK_05_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_06.png",
+          "name": "IMAGE_CLOCK_06_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_07.png",
+          "name": "IMAGE_CLOCK_07_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_08.png",
+          "name": "IMAGE_CLOCK_08_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_09.png",
+          "name": "IMAGE_CLOCK_09_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_10.png",
+          "name": "IMAGE_CLOCK_10_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_11.png",
+          "name": "IMAGE_CLOCK_11_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_12.png",
+          "name": "IMAGE_CLOCK_12_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_13.png",
+          "name": "IMAGE_CLOCK_13_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_14.png",
+          "name": "IMAGE_CLOCK_14_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_15.png",
+          "name": "IMAGE_CLOCK_15_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_16.png",
+          "name": "IMAGE_CLOCK_16_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_17.png",
+          "name": "IMAGE_CLOCK_17_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_18.png",
+          "name": "IMAGE_CLOCK_18_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_19.png",
+          "name": "IMAGE_CLOCK_19_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_20.png",
+          "name": "IMAGE_CLOCK_20_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_21.png",
+          "name": "IMAGE_CLOCK_21_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_22.png",
+          "name": "IMAGE_CLOCK_22_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_23.png",
+          "name": "IMAGE_CLOCK_23_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_24.png",
+          "name": "IMAGE_CLOCK_24_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_25.png",
+          "name": "IMAGE_CLOCK_25_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_26.png",
+          "name": "IMAGE_CLOCK_26_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_27.png",
+          "name": "IMAGE_CLOCK_27_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_28.png",
+          "name": "IMAGE_CLOCK_28_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_29.png",
+          "name": "IMAGE_CLOCK_29_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_30.png",
+          "name": "IMAGE_CLOCK_30_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_31.png",
+          "name": "IMAGE_CLOCK_31_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_32.png",
+          "name": "IMAGE_CLOCK_32_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_33.png",
+          "name": "IMAGE_CLOCK_33_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_34.png",
+          "name": "IMAGE_CLOCK_34_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_35.png",
+          "name": "IMAGE_CLOCK_35_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_36.png",
+          "name": "IMAGE_CLOCK_36_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_37.png",
+          "name": "IMAGE_CLOCK_37_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_38.png",
+          "name": "IMAGE_CLOCK_38_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_39.png",
+          "name": "IMAGE_CLOCK_39_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_40.png",
+          "name": "IMAGE_CLOCK_40_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_41.png",
+          "name": "IMAGE_CLOCK_41_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_42.png",
+          "name": "IMAGE_CLOCK_42_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_43.png",
+          "name": "IMAGE_CLOCK_43_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_44.png",
+          "name": "IMAGE_CLOCK_44_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_45.png",
+          "name": "IMAGE_CLOCK_45_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_46.png",
+          "name": "IMAGE_CLOCK_46_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_47.png",
+          "name": "IMAGE_CLOCK_47_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_48.png",
+          "name": "IMAGE_CLOCK_48_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_49.png",
+          "name": "IMAGE_CLOCK_49_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_50.png",
+          "name": "IMAGE_CLOCK_50_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_51.png",
+          "name": "IMAGE_CLOCK_51_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_52.png",
+          "name": "IMAGE_CLOCK_52_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_53.png",
+          "name": "IMAGE_CLOCK_53_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_54.png",
+          "name": "IMAGE_CLOCK_54_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_55.png",
+          "name": "IMAGE_CLOCK_55_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_56.png",
+          "name": "IMAGE_CLOCK_56_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_57.png",
+          "name": "IMAGE_CLOCK_57_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_58.png",
+          "name": "IMAGE_CLOCK_58_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_59.png",
+          "name": "IMAGE_CLOCK_59_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_60.png",
+          "name": "IMAGE_CLOCK_60_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_61.png",
+          "name": "IMAGE_CLOCK_61_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_62.png",
+          "name": "IMAGE_CLOCK_62_GABBRO",
+          "type": "bitmap"
+        },
+        {
+          "file": "clock/gabbro/clock_63.png",
+          "name": "IMAGE_CLOCK_63_GABBRO",
+          "type": "bitmap"
+        }
+      ]
+    }
+  }
+}
