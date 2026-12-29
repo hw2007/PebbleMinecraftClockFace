@@ -18,7 +18,8 @@
     "sdkVersion": "3",
     "enableMultiJS": true,
     "targetPlatforms": [
-      "gabbro"
+      "gabbro",
+      "chalk"
     ],
     "watchapp": {
       "watchface": true
@@ -428,6 +429,396 @@
           "name": "IMAGE_CLOCK_63",
           "type": "bitmap",
           "targetPlatforms": ["gabbro"]
+        },
+        {
+          "file": "clock/chalk/background.png",
+          "name": "IMAGE_CLOCK_BG",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_00.png",
+          "name": "IMAGE_CLOCK_00",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_01.png",
+          "name": "IMAGE_CLOCK_01",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_02.png",
+          "name": "IMAGE_CLOCK_02",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_03.png",
+          "name": "IMAGE_CLOCK_03",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_04.png",
+          "name": "IMAGE_CLOCK_04",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_05.png",
+          "name": "IMAGE_CLOCK_05",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_06.png",
+          "name": "IMAGE_CLOCK_06",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_07.png",
+          "name": "IMAGE_CLOCK_07",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_08.png",
+          "name": "IMAGE_CLOCK_08",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_09.png",
+          "name": "IMAGE_CLOCK_09",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_10.png",
+          "name": "IMAGE_CLOCK_10",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_11.png",
+          "name": "IMAGE_CLOCK_11",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_12.png",
+          "name": "IMAGE_CLOCK_12",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_13.png",
+          "name": "IMAGE_CLOCK_13",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_14.png",
+          "name": "IMAGE_CLOCK_14",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_15.png",
+          "name": "IMAGE_CLOCK_15",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_16.png",
+          "name": "IMAGE_CLOCK_16",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_17.png",
+          "name": "IMAGE_CLOCK_17",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_18.png",
+          "name": "IMAGE_CLOCK_18",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_19.png",
+          "name": "IMAGE_CLOCK_19",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_20.png",
+          "name": "IMAGE_CLOCK_20",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_21.png",
+          "name": "IMAGE_CLOCK_21",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_22.png",
+          "name": "IMAGE_CLOCK_22",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_23.png",
+          "name": "IMAGE_CLOCK_23",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_24.png",
+          "name": "IMAGE_CLOCK_24",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_25.png",
+          "name": "IMAGE_CLOCK_25",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_26.png",
+          "name": "IMAGE_CLOCK_26",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_27.png",
+          "name": "IMAGE_CLOCK_27",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_28.png",
+          "name": "IMAGE_CLOCK_28",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_29.png",
+          "name": "IMAGE_CLOCK_29",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_30.png",
+          "name": "IMAGE_CLOCK_30",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_31.png",
+          "name": "IMAGE_CLOCK_31",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_32.png",
+          "name": "IMAGE_CLOCK_32",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_33.png",
+          "name": "IMAGE_CLOCK_33",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_34.png",
+          "name": "IMAGE_CLOCK_34",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_35.png",
+          "name": "IMAGE_CLOCK_35",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_36.png",
+          "name": "IMAGE_CLOCK_36",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_37.png",
+          "name": "IMAGE_CLOCK_37",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_38.png",
+          "name": "IMAGE_CLOCK_38",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_39.png",
+          "name": "IMAGE_CLOCK_39",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_40.png",
+          "name": "IMAGE_CLOCK_40",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_41.png",
+          "name": "IMAGE_CLOCK_41",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_42.png",
+          "name": "IMAGE_CLOCK_42",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_43.png",
+          "name": "IMAGE_CLOCK_43",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_44.png",
+          "name": "IMAGE_CLOCK_44",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_45.png",
+          "name": "IMAGE_CLOCK_45",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_46.png",
+          "name": "IMAGE_CLOCK_46",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_47.png",
+          "name": "IMAGE_CLOCK_47",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_48.png",
+          "name": "IMAGE_CLOCK_48",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_49.png",
+          "name": "IMAGE_CLOCK_49",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_50.png",
+          "name": "IMAGE_CLOCK_50",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_51.png",
+          "name": "IMAGE_CLOCK_51",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_52.png",
+          "name": "IMAGE_CLOCK_52",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_53.png",
+          "name": "IMAGE_CLOCK_53",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_54.png",
+          "name": "IMAGE_CLOCK_54",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_55.png",
+          "name": "IMAGE_CLOCK_55",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_56.png",
+          "name": "IMAGE_CLOCK_56",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_57.png",
+          "name": "IMAGE_CLOCK_57",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_58.png",
+          "name": "IMAGE_CLOCK_58",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_59.png",
+          "name": "IMAGE_CLOCK_59",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_60.png",
+          "name": "IMAGE_CLOCK_60",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_61.png",
+          "name": "IMAGE_CLOCK_61",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_62.png",
+          "name": "IMAGE_CLOCK_62",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "file": "clock/chalk/clock_63.png",
+          "name": "IMAGE_CLOCK_63",
+          "type": "bitmap",
+          "targetPlatforms": ["chalk"]
         }
       ]
     }
